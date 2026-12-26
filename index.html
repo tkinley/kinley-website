@@ -489,7 +489,8 @@ footer{border-top:1px solid var(--line-soft);margin-top:60px;padding:26px 24px 4
 .cells canvas{display:block;width:100%;height:auto;aspect-ratio:420/232}
 .cells-toggle{position:absolute;top:0;right:0}
 .cells figcaption{margin-top:4px;max-width:46ch;font-size:12.5px;line-height:1.6;color:var(--ink-3)}
-@media(max-width:1020px){.hero{grid-template-columns:1fr;gap:18px}.cells{grid-column:1;grid-row:1;width:100%;max-width:480px}}
+@media(max-width:1020px){.hero{grid-template-columns:1fr;gap:30px}.hero>.reveal{grid-row:1}.cells{grid-column:1;grid-row:2;width:100%;max-width:480px}}
+@media(max-width:560px){.hero-role i:nth-of-type(2){flex-basis:100%;width:0;height:0;margin:-4px 0;opacity:0}}
 </style>
 </head>
 <body>
@@ -499,8 +500,8 @@ footer{border-top:1px solid var(--line-soft);margin-top:60px;padding:26px 24px 4
 
 <header class="nav" id="nav">
   <div class="nav-inner">
-    <a class="brand" href="#home" aria-label="Kinley Tenzin, home">
-      <span class="brand-mark">KT</span>
+    <a class="brand" href="#home">
+      <span class="brand-mark" aria-hidden="true">KT</span>
       <span class="brand-txt"><b>Kinley Tenzin</b><span>Ph.D. Student · Biology · K-State</span></span>
     </a>
     <nav class="nav-links" id="navlinks" aria-label="Main navigation">
@@ -1205,6 +1206,7 @@ footer{border-top:1px solid var(--line-soft);margin-top:60px;padding:26px 24px 4
     <a href="mailto:tenzin12@ksu.edu">tenzin12@ksu.edu</a>
     <a href="student-match.html">Student Opportunities</a>
     <a href="statistics.html">Alea</a>
+    <a href="statistics-self-study.html">Statistics Self-Study</a>
   </div>
 </footer>
 
