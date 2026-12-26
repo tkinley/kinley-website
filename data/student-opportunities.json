@@ -1740,7 +1740,7 @@
         "campus-benefits"
       ],
       "benefit_type": "Bundle",
-      "official_url": "https://www.apple.com/apple-music/student/",
+      "official_url": "https://www.apple.com/apple-music/",
       "eligibility_rules": {
         "known": [],
         "unknown": [
@@ -1783,7 +1783,7 @@
         "campus-benefits"
       ],
       "benefit_type": "Free 6 mo",
-      "official_url": "https://www.amazon.com/prime/student",
+      "official_url": "https://www.amazon.com/primestudent",
       "eligibility_rules": {
         "known": [],
         "unknown": [
@@ -1973,7 +1973,7 @@
         "financial-support"
       ],
       "benefit_type": "Free",
-      "official_url": "https://www.k-state.edu/legalservices/",
+      "official_url": "https://www.k-state.edu/legal/",
       "eligibility_rules": {
         "known": [],
         "unknown": [
@@ -2022,7 +2022,7 @@
         "financial-support"
       ],
       "benefit_type": "Free",
-      "official_url": "https://www.flinthillsatabus.com/",
+      "official_url": "https://www.fhata.org/",
       "eligibility_rules": {
         "known": [],
         "unknown": [
@@ -2070,7 +2070,7 @@
         "campus-benefits"
       ],
       "benefit_type": "Free",
-      "official_url": "https://lib.k-state.edu/spaces-computing/innovation-lab/",
+      "official_url": "https://lib.k-state.edu/technology/innovation-lab/",
       "eligibility_rules": {
         "known": [],
         "unknown": [
@@ -2118,7 +2118,7 @@
         "campus-benefits"
       ],
       "benefit_type": "Free",
-      "official_url": "https://www.k-state.edu/english/writing-center/",
+      "official_url": "https://www.k-state.edu/english/student-success/writingcenter/",
       "eligibility_rules": {
         "known": [],
         "unknown": [
@@ -3012,7 +3012,7 @@
           "campus-benefits"
         ],
         "benefit_type": "Free",
-        "official_url": "https://www.k-state.edu/sfa/aid/emergency-aid/",
+        "official_url": "https://www.k-state.edu/sfa/scholarships-aid/emergency-aid/",
         "eligibility_rules": {
           "known": [],
           "unknown": [
@@ -5178,7 +5178,7 @@
         "financial-support"
       ],
       "benefit_type": "Not specified in source",
-      "official_url": "https://www.zenni.com/",
+      "official_url": "https://www.zennioptical.com/",
       "eligibility_rules": {
         "known": [],
         "unknown": [
