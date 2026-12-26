@@ -14,8 +14,8 @@ const titles = (list) => list.map((r) => r.item.id);
 test('catalogue cards still match the resource library one to one', async () => {
   const html = await readFile(new URL('../student-benefits.html', import.meta.url), 'utf8');
   const cards = [...html.matchAll(/<article\b[^>]*>([\s\S]*?)<\/article>/g)];
-  assert.equal(cards.length, 108);
-  assert.equal(catalogue.opportunities.length, 166);
+  assert.equal(cards.length, 109);
+  assert.equal(catalogue.opportunities.length, 167);
   assert.equal(new Set(catalogue.opportunities.map((o) => o.id)).size, catalogue.opportunities.length);
   for (const [i, card] of cards.entries()) {
     const o = catalogue.opportunities[i].original_card || catalogue.opportunities[i];
