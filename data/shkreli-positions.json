@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-30",
  "scorecard": [
   {
    "ticker": "INMB",
@@ -1493,6 +1493,123 @@
  ],
  "events": [
   {
+   "date": "2026-12-24",
+   "tickers": [
+    "MRNA"
+   ],
+   "action": "result",
+   "note": "Paramount registrational study (P101 Part 2) topline: mRNA-3927 cut centrally adjudicated annualized metabolic decompensation events by 54% and propionic acidemia-related hospitalizations by 52% after about 12 months versus participants' own pretreatment period (n=24, no placebo arm). Companies plan to engage regulators on filing. He last said short Moderna on Oct 24.",
+   "url": "https://www.morningstar.com/news/accesswire/1564804msn/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia"
+  },
+  {
+   "date": "2026-12-23",
+   "tickers": [
+    "ABVX"
+   ],
+   "action": "info",
+   "note": "Submitted an NDA to FDA for once-daily oral obefazimod in adults with moderately to severely active ulcerative colitis, supported by Phase 3 ABTECT induction and maintenance results; subject to FDA acceptance for filing. He said he was long Abivax in September and October.",
+   "url": "https://markets.financialcontent.com/winslow/article/gnwcq-2026-12-23-abivax-submits-new-drug-application-to-us-fda-for-obefazimod-for-the-treatment-of-ulcerative-colitis"
+  },
+  {
+   "date": "2026-12-22",
+   "tickers": [
+    "MRNA"
+   ],
+   "action": "result",
+   "note": "FDA accepted and granted Priority Review to the Merck/Moderna BLA for intismeran autogene plus Keytruda as adjuvant therapy for completely resected stage IIB-IV melanoma, with a PDUFA date of June 28, 2027. The application rests on INTerpath-001, where the combination cut the risk of recurrence or death by 42% versus Keytruda alone. He last said short Moderna on Oct 24.",
+   "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/"
+  },
+  {
+   "date": "2026-12-17",
+   "tickers": [
+    "MRNA"
+   ],
+   "action": "result",
+   "note": "Phase 2 INTerpath-005 interim analysis: intismeran autogene plus Keytruda met the pre-specified interim disease-free-survival threshold in radically resected high-risk muscle-invasive urothelial cancer, supporting expansion of the program. The interim look was administrative, with no formal statistical testing and no effect size disclosed; formal DFS testing is reserved for the final analysis. He last said short Moderna on Oct 24.",
+   "url": "https://oncodaily.com/not-to-miss/merck-moderna-interpath-005-655094"
+  },
+  {
+   "date": "2026-12-17",
+   "tickers": [
+    "NVO"
+   ],
+   "action": "result",
+   "note": "FDA approved Glemway (cagrilintide/semaglutide, formerly CagriSema), the first approved weight-management therapy combining a GLP-1 agonist with an amylin analogue; REDEFINE 1 showed 22.7% mean weight loss at 68 weeks (efficacy estimand). His only tracked Novo remark was an unclear 'long Novo' in September, not clearly his own book.",
+   "url": "https://www.biopharminternational.com/view/glp-1-amylin-weight-loss-glemway-fda-approval-novo-nordisk"
+  },
+  {
+   "date": "2026-12-16",
+   "tickers": [
+    "SPRB"
+   ],
+   "action": "info",
+   "note": "Submitted its BLA to FDA seeking accelerated approval of tralesinidase alfa (TA-ERT) for Sanfilippo syndrome type B, proposing CSF heparan sulfate non-reducing end as a surrogate endpoint; requested Priority Review, confirmatory TrAnsform study underway, potential launch in H2 2027 if approved. FDA has 60 days to decide on filing acceptance. This is the BLA submission he was waiting on in October, when he said he was holding Spruce through the drawdown.",
+   "url": "https://www.morningstar.com/news/business-wire/20261216627305/spruce-biosciences-submits-biologics-license-application-to-us-fda-seeking-accelerated-approval-of-tralesinidase-alfa-enzyme-replacement-therapy-for-sanfilippo-syndrome-type-b"
+  },
+  {
+   "date": "2026-12-16",
+   "tickers": [
+    "BCRX"
+   ],
+   "action": "result",
+   "note": "Early Phase 1/1b data for BCX17725 in Netherton syndrome: mean IASI reduction of 32.4% at week 12, with 5 of 9 completers achieving at least a 30% reduction and no safety signals identified; no control arm. The company plans to expand enrollment to optimize dosing, with a program update in H2 2027. He listed BioCryst among his longs and referred to 'my $BCRX' in September.",
+   "url": "https://www.morningstar.com/news/globe-newswire/9896852/biocryst-reports-positive-early-clinical-data-from-ongoing-study-of-bcx17725-in-people-living-with-netherton-syndrome"
+  },
+  {
+   "date": "2026-12-15",
+   "tickers": [
+    "KOD"
+   ],
+   "action": "result",
+   "note": "Phase 3 PEAK pivotal analysis 1: both 5 mg and 10 mg doses of Keyzelody (KSI-101) met the primary and key secondary endpoints in macular edema secondary to inflammation (300-patient first cohort); shares up more than 11% premarket. Company called it its fourth major Phase 3 win of 2026; second cohort data expected Q2 2027, BLA filing planned Q2 2027. He had covered his DAYBREAK short Sep 30 and re-shorted smaller.",
+   "url": "https://www.tradingview.com/news/stocktwits:13ec5a1b3094b:0-kod-stock-on-track-to-hit-over-5-year-high-after-kodiak-sciences-scores-fourth-major-phase-3-win-of-2026/"
+  },
+  {
+   "date": "2026-12-14",
+   "tickers": [
+    "SLS"
+   ],
+   "action": "result",
+   "note": "Preliminary randomized Phase 2 Group 4 data at ASH: SLS009 (tambiciclib) plus azacitidine/venetoclax gave an 89% overall response rate (8/9) in newly diagnosed TP53-mutated AML versus 40% (4/10) on azacitidine/venetoclax alone; across all 39 evaluable patients 75% versus 63%. Small, preliminary, no survival data yet for the frontline cohort. He remains short SLS on the REGAL thesis.",
+   "url": "https://www.morningstar.com/news/globe-newswire/9894921/sellas-life-sciences-announces-positive-preliminary-phase-2-data-showing-sls009-in-combination-with-azacitidinevenetoclax-more-than-doubled-response-rate-in-newly-diagnosed-tp53-mutated-aml"
+  },
+  {
+   "date": "2026-12-14",
+   "tickers": [
+    "CAPR"
+   ],
+   "action": "info",
+   "note": "Announced CEO Linda Marban resigned effective Dec 11, COO/CSO Kristi Elliott became interim CEO, workforce cut by about 45% to extend cash runway, and a Type A meeting with FDA will be requested to align on a path forward for Deramiocel after the Nov 20 second CRL.",
+   "url": "https://www.morningstar.com/news/globe-newswire/9895185/capricor-therapeutics-announces-leadership-transition"
+  },
+  {
+   "date": "2026-12-14",
+   "tickers": [
+    "SRPT"
+   ],
+   "action": "result",
+   "note": "Phase 1/2 multiple-ascending-dose data: SRP-1001 gave about 90% knockdown of DUX4-regulated genes at 8 mg/kg in FSHD1, with registrational development planned for 2027; SRP-1003 gave 54% DMPK knockdown at day 30 in DM1, with further analysis planned. He listed Sarepta among his longs in July.",
+   "url": "https://markets.financialcontent.com/thepilotnews/article/bizwire-2026-12-14-sarepta-announces-new-clinical-data-from-multiple-ascending-dose-studies-of-investigational-treatments-for-fshd1-and-dm1"
+  },
+  {
+   "date": "2026-12-12",
+   "tickers": [
+    "MRNA"
+   ],
+   "action": "result",
+   "note": "Updated Phase 1/2 MyEngage data at ASH: mRNA-2808 multiplexed T-cell engager gave a 45% overall response rate (10/22 evaluable) in heavily pretreated relapsed/refractory multiple myeloma, including two stringent complete responses; no dose-limiting toxicities. He last said short Moderna on Oct 24.",
+   "url": "https://www.morningstar.com/news/accesswire/1552554msn/moderna-presents-updated-phase-12-data-for-investigational-multiplexed-t-cell-engager-therapy-mrna-2808-at-2026-american-society-of-hematology-annual-meeting"
+  },
+  {
+   "date": "2026-11-30",
+   "tickers": [
+    "CAPR"
+   ],
+   "action": "info",
+   "note": "Oppenheimer downgraded CAPR to Perform (from Outperform) after reviewing the CRL, saying approval would need a new randomized trial taking several years and straining cash; shares hit a 6.5-year intraday low of $1.65. Capricor scheduled a Dec 1 call to discuss its CRL response (the Nov 23 call had been postponed).",
+   "url": "https://stocktwits.com/news-articles/markets/equity/capr-stock-hits-lowest-level-in-over-6-years-oppenheimer-deramiocel-approval-several-years/cNR4ZWAR98E"
+  },
+  {
    "date": "2026-11-23",
    "tickers": [
     "CAPR"
@@ -1563,7 +1680,7 @@
    ],
    "action": "info",
    "note": "In X posts quoted by Stocktwits, calls the REGAL data 'sketch' ('$SLS is CAPR 2'; p=0.035 means '1 patient tipping point to p>0.05') and predicts the FDA will not approve Deramiocel by Nov 22.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/pharma-bro-shkreli-calls-sls-results-sketch-compares-leukemia-vaccine-data-to-capricor-s-deramiocel/cNbO4Q6R9hf"
+   "url": "https://alpha-web-qa.stocktwits.com/news-articles/markets/equity/pharma-bro-shkreli-calls-sls-results-sketch-compares-leukemia-vaccine-data-to-capricor-s-deramiocel/cNbO4Q6R9hf"
   },
   {
    "date": "2026-11-11",
@@ -1617,7 +1734,7 @@
    ],
    "action": "result",
    "note": "ABTECT subgroup analysis presented at ACG: obefazimod showed clinically meaningful symptom improvement within one week in ulcerative colitis. NDA filing still planned for late Q4 2026.",
-   "url": "https://www.healio.com/news/gastroenterology/20261030/ulcerative-colitis-symptoms-improve-within-1-week-of-treatment-with-obefazimod"
+   "url": "https://wisevoter.com/world/2026/11/03/obefazimod-colitis-symptom-relief-one-week"
   },
   {
    "date": "2026-10-29",
@@ -2093,6 +2210,24 @@
    "action": "short",
    "note": "Starts the $30K Schwab challenge and begins building a Capricor short on day one (per court filing).",
    "url": "https://ag.ny.gov/sites/default/files/court-filings/federal-trade-commission-et-al-v-martin-shkreli-memorandum-2026.pdf"
+  },
+  {
+   "date": "2026-12-01",
+   "tickers": [
+    "CAPR"
+   ],
+   "action": "info",
+   "note": "Held its CRL response call: CEO Linda Marban said the company will explore all available regulatory options, including a Type A meeting with FDA and formal dispute resolution, and is hiring an independent law firm to investigate allegations tied to the FDA BIMO inspection. Marban said the Regulatory Responsibility Letter the FDA cited was never received.",
+   "url": "https://www.cellgenetherapyreview.com/3972-News/629676-Capricor-to-challenge-FDA-rejection-of-DMD-cell-therapy/"
+  },
+  {
+   "date": "2026-12-08",
+   "tickers": [
+    "CAPR"
+   ],
+   "action": "info",
+   "note": "Released new HOPE-3 analyses (not yet peer reviewed) showing the primary endpoint remained statistically significant in 89% of 190 alternative analyses, with every estimate favoring Deramiocel; plans to request a Type A meeting with FDA and is evaluating formal dispute resolution. Shares up more than 13% on the day.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/capricor-releases-new-deramiocel-data-after-regulatory-setback-plans-for-type-a-fda-meeting/cN50unVR9HN"
   }
  ],
  "courtNamed": [
