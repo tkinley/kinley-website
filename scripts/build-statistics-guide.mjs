@@ -273,7 +273,7 @@ const head = (title, description, prefix, interactive=false, dashboard=false, so
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${prefix}assets/research-notes.css?v=6">
+<link rel="stylesheet" href="${prefix}assets/research-notes.css?v=7">
 ${interactive?`<script type="module" src="${prefix}assets/statistics-labs.mjs?v=4"></script>`:''}
 ${dashboard?`<script type="module" src="${prefix}assets/statistics-dashboard.mjs?v=2"></script>`:''}
 </head>`;
